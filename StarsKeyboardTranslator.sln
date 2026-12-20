@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarsKeyboard.Input", "src\StarsKeyboard.Input\StarsKeyboard.Input.csproj", "{659EB637-57CB-402B-9212-04B595020EA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarsKeyMapper", "src\StarsKeyMapper\StarsKeyMapper.csproj", "{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarsViceTranslator", "src\StarsViceTranslator\StarsViceTranslator.csproj", "{18855935-1993-464E-991B-B6813DE690F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|x64.Build.0 = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Debug|x86.Build.0 = Debug|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|x64.ActiveCfg = Release|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|x64.Build.0 = Release|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|x86.ActiveCfg = Release|Any CPU
+		{659EB637-57CB-402B-9212-04B595020EA2}.Release|x86.Build.0 = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|x64.Build.0 = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Debug|x86.Build.0 = Debug|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|x64.ActiveCfg = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|x64.Build.0 = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|x86.ActiveCfg = Release|Any CPU
+		{422C2D1A-04B2-43E4-8E26-FDA7ACB5D65E}.Release|x86.Build.0 = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|x64.Build.0 = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Debug|x86.Build.0 = Debug|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|x64.ActiveCfg = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|x64.Build.0 = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|x86.ActiveCfg = Release|Any CPU
+		{18855935-1993-464E-991B-B6813DE690F0}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

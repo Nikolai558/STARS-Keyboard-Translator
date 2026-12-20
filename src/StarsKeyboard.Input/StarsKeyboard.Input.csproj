@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Reusable keyboard input plumbing: low-level hook, Raw Input, P/Invoke declarations, key naming.
+    Shared by the key-capture tool now and the translator app later.
+    Windows-only (user32). UseWindowsForms is only for the Keys enum names and NativeWindow.
+  -->
+  <PropertyGroup>
+    <!-- TargetFramework comes from Directory.Build.props at the repo root. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Debug symbols inside the DLL (no separate .pdb), so single-file publishes stay one file. -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+</Project>

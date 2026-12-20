@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WinExe: no console window; the app lives in the system tray. -->
+    <OutputType>WinExe</OutputType>
+    <!-- TargetFramework and RollForward come from Directory.Build.props at the repo root. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StarsKeyboard.Input\StarsKeyboard.Input.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      The default key map is compiled into the exe, so a single-file build needs no other files.
+      A vice-keymap.json placed next to the exe overrides it ("Open key map file" in the tray creates one).
+    -->
+    <None Remove="vice-keymap.json" />
+    <EmbeddedResource Include="vice-keymap.json" LogicalName="vice-keymap.json" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,21 @@
+<Project>
+
+  <!--
+    Settings shared by every project in this repo (MSBuild picks this file up automatically).
+    To move to a newer .NET, change the version here only.
+  -->
+  <PropertyGroup>
+    <!--
+      The .NET version we build against, which is also the MINIMUM needed to run.
+      .NET 10 is a long-term-support release (supported until November 2028).
+    -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+
+    <!--
+      Allow running on any NEWER .NET too (e.g. 11, 12) if 10 isn't installed. Only affects the
+      two apps; it's ignored for the class library. Older versions can never run it.
+    -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+</Project>
