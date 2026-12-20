@@ -21,12 +21,14 @@ CRC was built to understand those controller buttons. vice only listens to the k
 
 ## Getting started
 
-1. **Get the app**: build `StarsViceTranslator.exe` (see [Building the app](#building-the-app) below).
+1. **Download `StarsViceTranslator.exe`** from the [latest release](https://github.com/Nikolai558/STARS-Keyboard-Translator/releases/latest).
 2. **Put it anywhere you like**, such as your Desktop or a `Tools` folder. There's nothing to install.
 3. **Double-click it.** A small round **S** icon appears in your system tray (bottom-right, near the clock; it may be hidden under the **^** arrow).
 4. **Start vice** and use your STARS keyboard as normal.
 
 That's it. 🎉
+
+> **Windows protected your PC?** If Windows shows that blue box the first time, click **More info → Run anyway**. It appears because the app isn't code-signed.
 
 > 💡 **Where to keep it:** pick a folder you own, like `Documents\STARS Translator`. Folders such as `Program Files` work too, but Windows will ask for permission if you ever edit the key map.
 
@@ -105,7 +107,7 @@ The translator only ever acts while **vice** is the window you're using. Everywh
 | MIN | End | | F14 | F14 |
 | | | | F16 | F16 |
 
-**Not used in vice:** CORE, SIGN ON, MODE, and the blank keys. vice doesn't have these functions, so they're simply ignored.
+**Not used in vice:** CORE, SIGN ON, ACTIVATE, MODE, and the blank keys. vice doesn't have these functions, so they're simply ignored.
 
 **Good to know:** LDR, CHAR SIZE, SHIFT, RNG RING, RANGE, PREF SET and SITE only work while vice's DCB menu bar is showing. Press **DCB** to show it.
 
@@ -132,6 +134,8 @@ Want to go back to the original layout? Just delete `vice-keymap.json`; the app 
 
 ## Building the app
 
+You only need this if you want to build it yourself. Otherwise, just download it from [Releases](https://github.com/Nikolai558/STARS-Keyboard-Translator/releases/latest).
+
 You'll need the free [.NET SDK](https://dotnet.microsoft.com/download) (version 10 or newer). Open a terminal in this folder and run **one** of these:
 
 **Small version** (about 250 KB): for a PC that has the .NET Desktop Runtime (version 10 or newer) installed. Most PCs with other .NET apps already do, and if not, Windows offers a download link the first time you run it.
@@ -140,15 +144,13 @@ You'll need the free [.NET SDK](https://dotnet.microsoft.com/download) (version 
 dotnet publish src\StarsViceTranslator -p:PublishProfile=SingleFileSmall
 ```
 
-**All-in-one version** (about 70 MB): runs on any 64-bit Windows 10/11 PC with nothing else installed. Best for sharing with friends.
+**All-in-one version** (about 50 MB): runs on any 64-bit Windows 10/11 PC with nothing else installed. Best for sharing with friends.
 
 ```powershell
 dotnet publish src\StarsViceTranslator -p:PublishProfile=SingleFile
 ```
 
 Your app appears in `src\StarsViceTranslator\bin\publish\` as a single `StarsViceTranslator.exe` file.
-
-> If Windows shows a blue "Windows protected your PC" box on another computer, click **More info → Run anyway**. That happens with any app that isn't from a big publisher.
 
 **Just want to try it from the source?** Run `dotnet run --project src\StarsViceTranslator`. Press **Ctrl + C** in that terminal (or use **Exit** in the tray) to stop it.
 
